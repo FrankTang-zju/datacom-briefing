@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e0f12">
+  <title>数通行业资讯梳理｜2026年11月28日</title>
+  <style>
+    :root {
+      --bg: #0e0f12;
+      --bg-soft: #14151a;
+      --card: #1a1c22;
+      --ink: #eeeae4;
+      --ink-2: #c9c5bd;
+      --muted: #8f8c85;
+      --line: rgba(238, 234, 228, 0.09);
+      --line-strong: rgba(238, 234, 228, 0.16);
+      --gold: #d4a574;
+      --gold-dim: rgba(212, 165, 116, 0.14);
+      --link: #8fb7d4;
+      --link-hover: #c5dcec;
+      --warn: #e0b07a;
+      --sans: "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+      --serif: "Songti SC", "Noto Serif SC", "STSong", "Source Han Serif SC", "SimSun", "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1200px 560px at 50% -80px, rgba(212, 165, 116, 0.07), transparent 60%),
+        var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    ::selection { background: rgba(212, 165, 116, 0.28); color: var(--ink); }
+    .wrap { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 52px 0 72px; }
+
+    .masthead { text-align: center; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-block; color: var(--gold); font-size: 12px; letter-spacing: 0.38em; font-weight: 500; padding-left: 0.38em; }
+    .rule-gold { width: 36px; height: 1px; background: var(--gold); margin: 14px auto 16px; opacity: 0.85; }
+    .masthead h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(32px, 5.4vw, 46px);
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      padding-left: 0.16em;
+      line-height: 1.15;
+    }
+    .subhead { margin: 12px 0 0; color: var(--ink-2); font-size: 15px; letter-spacing: 0.04em; }
+    .date { margin: 6px 0 0; color: var(--muted); font-size: 13px; letter-spacing: 0.08em; }
+
+    .meta-box {
+      margin: 24px 0 0;
+      padding: 14px 18px 13px;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      color: var(--ink-2);
+      font-size: 13.5px;
+      line-height: 1.7;
+    }
+    .meta-box p { margin: 0; }
+    .meta-box strong { color: var(--ink); font-weight: 600; }
+
+    .toc { margin: 32px 0 0; }
+    .kicker, .section-label {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+    }
+    .kicker { display: block; margin-bottom: 12px; }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .toc-card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px 12px;
+      color: inherit;
+      text-decoration: none;
+    }
+    .toc-card:hover { border-color: var(--line-strong); background: #1e2026; }
+    .toc-card .kicker { margin-bottom: 8px; }
+    .toc-card ul { margin: 0; padding: 0; list-style: none; }
+    .toc-card li {
+      color: var(--ink-2);
+      font-size: 13.5px;
+      line-height: 1.55;
+      padding: 3px 0;
+    }
+
+    .lead { margin: 36px 0 8px; color: var(--ink-2); font-size: 17px; line-height: 1.9; }
+    .lead p { margin: 0; }
+    .lead p + p { margin-top: 0.95em; }
+
+    .section { margin-top: 48px; }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .section-label::after { content: ""; flex: 1; height: 1px; background: var(--line-strong); }
+
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 22px 16px;
+    }
+    article + article { margin-top: 12px; }
+    article h2 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 18.5px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    .meta {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+    .summary { margin: 12px 0 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.8; }
+    .summary p { margin: 0; }
+    .summary p + p { margin-top: 0.7em; }
+    .note { color: var(--warn); }
+
+    .links { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 4px; }
+    .links a {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 8px;
+      color: var(--link);
+      text-decoration: none;
+      font-size: 13px;
+      line-height: 1.4;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .links a:hover { background: var(--gold-dim); color: var(--link-hover); }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.7;
+      text-align: center;
+    }
+    footer p { margin: 0; }
+    footer p + p { margin-top: 6px; }
+
+    @media (max-width: 640px) {
+      .wrap { width: min(100%, calc(100% - 28px)); padding: 36px 0 60px; }
+      .masthead h1 { letter-spacing: 0.1em; padding-left: 0.1em; }
+      .toc-grid { grid-template-columns: 1fr; }
+      article { padding: 18px 16px 14px; }
+      article h2 { font-size: 17.5px; }
+      .lead { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="brand">数通资讯</div>
+      <div class="rule-gold"></div>
+      <h1>行业梳理</h1>
+      <p class="subhead">数据中心光通信与 AI 集群互连</p>
+      <p class="date">2026年11月28日 · 星期六 · 北京时间</p>
+    </header>
+
+    <div class="meta-box">
+      <p><strong>覆盖时段：</strong>以 2026 年 11 月 14 日至 28 日早晨（北京时间，UTC+8）的新动态为主。更早但仍有效的政策与技术背景，已在相应条目标明发布时间。</p>
+    </div>
+
+    <nav class="toc" aria-label="本期要点">
+      <span class="kicker">本期要点</span>
+      <div class="toc-grid">
+        <a class="toc-card" href="#industry">
+          <div class="kicker">行业资讯</div>
+          <ul>
+            <li>龙头澄清：订单可见度仍在 2027 年</li>
+            <li>LightCounting：增速仍高，动量或在变化</li>
+            <li>光迅百亿元硅光项目开工</li>
+          </ul>
+        </a>
+        <a class="toc-card" href="#tech">
+          <div class="kicker">技术进展</div>
+          <ul>
+            <li>Lambda 大规模部署，英伟达称 CPO 已量产</li>
+            <li>Omdia：2027 年可插拔仍是主力</li>
+            <li>1.6T 交换端口首季量产即破百万</li>
+          </ul>
+        </a>
+        <a class="toc-card" href="#players">
+          <div class="kicker">主要玩家</div>
+          <ul>
+            <li>Marvell 全股票收购 Lumentum</li>
+            <li>源杰签下 17.44 亿元激光器订单</li>
+            <li>Coherent 数据中心收入同比增 79%</li>
+          </ul>
+        </a>
+        <a class="toc-card" href="#policy">
+          <div class="kicker">美国政策</div>
+          <ul>
+            <li>BIS 规则 11 月 19 日生效，不直接管光模块</li>
+            <li>FCC 限制进口仍在讨论，尚无正式规则</li>
+            <li>近两周未见新的光模块专项关税</li>
+          </ul>
+        </a>
+      </div>
+    </nav>
+
+    <section class="lead">
+      <p>本时段最需要先看清的，是需求和政策两条线的温差。国内光模块龙头近两周以公告澄清：在手订单仍覆盖到 2027 年，800G 与 1.6T 仍是今年交付主力，公司层面否认大面积砍单。与此同时，LightCounting 认为三季报依然很强，但龙头同比增速已不再加速，并对 2027 年以太网光模块给出相对保守的 50% 增长假设。</p>
+      <p>技术上，Lambda 宣布在魁北克用英伟达 Photonics CPO 交换机连接逾万颗 GPU，英伟达随后称 scale-out CPO 已进入量产；研究机构则提醒，2027 年可插拔仍是出货主力，NPO 认可度在上升。产业链上，Marvell 宣布以全股票方式收购 Lumentum，预计 2028 年上半年完成，尚待批准。政策上要分开看：BIS 11 月 19 日生效的规则约束的是先进算力远程使用与转口，并不直接管制光模块；路透称 FCC 仍在推进限制进口中国产新型光模块，目前没有正式规则文本。</p>
+    </section>
+
+    <section class="section" id="industry">
+      <div class="section-label">行业资讯</div>
+
+      <article>
+        <h2>国内龙头密集澄清：订单可见度仍在 2027 年，否认大面积砍单</h2>
+        <p class="meta">来源：中际旭创、新易盛、天孚通信公告；经济参考报；第一财经　·　时间：11 月 3 日至 18 日（北京时间，UTC+8）</p>
+        <div class="summary">
+          <p>针对海外客户砍单或下修需求的传言，三家龙头近两周以公告澄清：在手订单仍覆盖到 2027 年，800G 与 1.6T 仍是今年交付主力。中际旭创称，绝大部分客户未下修需求，部分客户 1.6T 需求还有增加，2027 年绝大部分订单已覆盖全年；光模块供应整体仍偏紧。新易盛预计 NPO 2027 年批量出货、2028 年大规模交付。天孚通信称 CPO 配套已进入批量交付，NPO 配套仍在送样验证。公司公告说明当前订单账面充实，但并不能单独证明 2027 年以后增速不会放缓。</p>
+        </div>
+        <ul class="links">
+          <li><a href="http://disc.static.szse.cn/download/disc/disk03/finalpage/2026-11-06/2f157d83-5aaf-486b-be0b-b9c0f01bf8e6.PDF">中际旭创公告（11 月 6 日）</a></li>
+          <li><a href="https://m.yicai.com/news/103424275.html">第一财经</a></li>
+          <li><a href="https://static.cninfo.com.cn/finalpage/2026-11-18/1225678180.PDF">新易盛公告（11 月 18 日）</a></li>
+          <li><a href="https://static.cninfo.com.cn/finalpage/2026-11-18/1225678291.PDF">天孚通信公告（11 月 18 日）</a></li>
+          <li><a href="http://jjckb.xinhuanet.com/20261116/21ac0259cd604039af30fcc364fdac73/c.html">经济参考报</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>LightCounting：三季报仍强，但市场动量可能正在变化</h2>
+        <p class="meta">来源：LightCounting November 2026 LightTrends Newsletter　·　时间：2026 年 11 月 16 日</p>
+        <div class="summary">
+          <p>该机构在 <em>Is the Optical Transceiver Market Losing Momentum?</em> 中写道，2026 年三季报仍然非常强，但龙头同比增速已不再加速：中际旭创由一季度 207%、二季度 192% 降至三季度 189%，新易盛由 116%、109% 降至 92%。通讯估计三季度整体市场增速约 125%，与二季度大致相当；预计全年以太网光模块销售仍增 115%–120%。对 2027 年的现有预测已相对保守，为增长 50%，并与云厂商资本开支增速由约 70% 回落至约 50% 的假设相关。这是研究机构对动量的判断，不是下游已经削减订单的直接证据。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.lightcounting.com/newsletter/en/november-2026-is-the-optical-transceiver-market-losing-momentum-461">LightCounting 11 月通讯</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>摩根大通转述：数据中心光模块 2030 年规模上修至 880 亿美元</h2>
+        <p class="meta">来源：观点网转述摩根大通 11 月 24 日报告　·　时间：观点网报道于 11 月 25 日 21:39（UTC+8）</p>
+        <div class="summary">
+          <p>据转述，LightCounting 将数据中心光模块 2030 年规模由此前约 700 亿美元上调至 880 亿美元，2026–2030 年复合增速接近 20%。增量几乎全部来自 800G；路径上，800G 在 2028 年触及近 400 亿美元峰值后回落，1.6T 到 2030 年增至 400 亿美元以上，3.2T 从 2027 年起步、2030 年接近 200 亿美元。这是对长期总量的上修，与短期动量可能见顶并不矛盾。<span class="note">本稿未能打开 LightCounting 长期预测原文，数字来自转述，引用时建议以机构原报告为准。</span></p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.guandian.cn/article/20261125/633190.html">观点网</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>光迅科技启动百亿元级高端光电子及硅光项目</h2>
+        <p class="meta">来源：湖北省经信厅；经济参考报　·　时间：项目一期 11 月 1 日开工，经信厅稿件 11 月 2 日 09:13（UTC+8）</p>
+        <div class="summary">
+          <p>总投资 102 亿元的项目一期在武汉东湖综保区开工，建设工期 14 个月，方向包括下一代可插拔、CPO/NPO 光引擎和全光交换，官方称达产后年产高速光模块超 1000 万只。经济参考报 11 月 16 日称，光迅科技在手订单充足，预计 2027 年需求仍将旺盛；合同负债由年初 4.31 亿元增至 12.95 亿元。扩产说明企业对 2027 年交付仍在加码，达产仍取决于建设和提货节奏。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://jxt.hubei.gov.cn/bmdt/rdjj/202611/t20261102_6046371.shtml">湖北省经信厅</a></li>
+          <li><a href="http://jjckb.xinhuanet.com/20261116/21ac0259cd604039af30fcc364fdac73/c.html">经济参考报</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="tech">
+      <div class="section-label">技术进展</div>
+
+      <article>
+        <h2>Lambda 宣布首个大规模 CPO 部署，英伟达称已进入量产</h2>
+        <p class="meta">来源：Lambda 新闻稿；NVIDIA 博客与 2027 财年三季度财报　·　时间：11 月 16–17 日</p>
+        <div class="summary">
+          <p>Lambda 宣布在魁北克园区用英伟达 Photonics CPO 交换机连接逾万颗 Blackwell Ultra GPU，采用 144 个 800Gb/s 液冷端口和 18 个可更换外置光源。英伟达随后在财报电话会上称，scale-out CPO 已进入量产；网络业务三季度收入超过 210 亿美元。厂商还给出能效最高提升 5 倍、可靠性最高提升 15 倍，以及更低时延和光引擎温度的对比，<span class="note">这些尚未看到独立第三方的全网验证。</span> 这标志着 CPO 已进入至少一家 neocloud 的生产环境，但并不等于可插拔将被迅速替换。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://lambda.com/blog/worlds-first-large-scale-deployment-of-nvidia-photonics-switches-with-cpo">Lambda 新闻稿</a></li>
+          <li><a href="https://blogs.nvidia.cn/blog/lambda-photonics/">NVIDIA 中文博客</a></li>
+          <li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/">NVIDIA 三季度财报</a></li>
+          <li><a href="https://www.investing.com/news/transcripts/earnings-call-transcript-nvidia-tops-q3-2026-estimates-and-lifts-outlook-93CH-5034300">电话会文字记录</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>Omdia：2027 年可插拔仍是主力，NPO 认可度上升</h2>
+        <p class="meta">来源：Omdia Brief，Mingyang Lyu　·　时间：2026 年 11 月 20 日</p>
+        <div class="summary">
+          <p>Omdia 认为，近中期部署仍将由可插拔主导，2027 年 OSFP 家族仍由 200G/lane 和 1.6T 支撑。NPO 在 2026 年下半年认可度上升，生态更开放、制造流程对现有产业更友好；CPO 比特密度最高，但 2027 年地址市场仍可能小于 NPO。报告称二者已有部分出货，不再只是原型。OFC 与 OCP 上还出现了更高密度的 XPO、USFP 形态，后者尚未对更广泛产业完全开放。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://omdia.tech.informa.com/om147093/packaged-optics-and-other-high-density-variants--2h26-update">Omdia 2H26 更新</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>Dell’Oro：AI 后端以太网销售翻倍，1.6T 端口首季量产即破百万</h2>
+        <p class="meta">来源：Dell’Oro Group 新闻稿　·　时间：2026 年 11 月 25 日</p>
+        <div class="summary">
+          <p>2026 年三季度 AI 后端以太网交换机销售翻倍以上。该机构指出两个拐点：以太网开始在 scale-up 中进入规模部署，且在 scale-out 中的采用继续快于 InfiniBand；1.6T 以太网交换端口在首个量产季度即突破 100 万。Celestica 与英伟达并列销售首位，Arista 第三，Cisco 份额提升最明显、位列第四。新闻稿统计的是交换机端口，不能简单等同于光模块只数。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.delloro.com/newsroom/ai-back-end-ethernet-sales-3q-2026/">Dell’Oro 新闻稿</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>开放以太网 scale-up 规范继续落地，产品节奏仍落后于已出货硅片</h2>
+        <p class="meta">来源：Broadcom / Arista；RCRTech　·　时间：11 月 2 日、11 月 23 日</p>
+        <div class="summary">
+          <p>OCP 已公布 SUE-T 和 ESUN 基础规范，尽量复用以太网和 UEC 机制。RCRTech 提醒：超大规模客户当前采购的仍是已能量产的硅片，UALink、UEC、ESUN 的产品化仍有待观察。机柜内短距仍以铜为主，机柜之间加速转向光。2026 年 3 月成立的 OCI-MSA 已发布 Gen 1 规范。规范文本与 2027 年实际产品进度之间仍有距离。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.broadcom.com/company/news/articles/ethernet/sue-t-completing-common-path-ethernet-scale-up">Broadcom：SUE-T</a></li>
+          <li><a href="https://rcrtech.com/semiconductor-news/scale-up-networking-nvidia-ethernet/">RCRTech 综述</a></li>
+          <li><a href="https://www.broadcom.com/company/news/articles/optics/scaling-ai-infrastructure-with-integrated-optics">Broadcom 集成光学（10 月 21 日）</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>LPO / LRO / RPO：本时段未见重大新标准或超大规模部署</h2>
+        <p class="meta">时间：2026 年 11 月 14–28 日</p>
+        <div class="summary">
+          <p>近两周的主流媒体、公司公告和标准组织公开渠道中，没有检索到关于 LPO、LRO 或 RPO 的新一轮重大标准发布，也没有看到可与 Lambda CPO 部署相比的超大规模生产公告。全重定时、半重定时和线性直驱仍是可插拔路线上的可选组合，需按链路预算和主机能力选择。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://omdia.tech.informa.com/om147093/packaged-optics-and-other-high-density-variants--2h26-update">参见 Omdia 报告</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="players">
+      <div class="section-label">主要玩家</div>
+
+      <article>
+        <h2>Marvell 宣布全股票收购 Lumentum，预计 2028 年上半年完成</h2>
+        <p class="meta">来源：Marvell / Lumentum 联合新闻稿；CNBC　·　时间：2026 年 11 月 2 日</p>
+        <div class="summary">
+          <p>Lumentum 股东每股换得 4.5 股 Marvell 股票，隐含企业价值约 1150 亿美元，溢价约 23.9%。交易逻辑是把 DSP、交换与激光器、光模块、OCS 放进同一协同设计体系。完成后原 Marvell 股东将持有约 67%，Lumentum 股东约 33%。交易尚待股东和监管批准，短期内不改变现有供货界面。消息公布当天，Marvell 股价下跌约 13%，Lumentum 下跌近 19%。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity">Marvell 联合新闻稿</a></li>
+          <li><a href="https://www.cnbc.com/2026/11/02/marvell-lumentum-ai-deal.html">CNBC</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>中际旭创、新易盛、天孚：主力仍是 800G / 1.6T，下一代互连窗口已打开</h2>
+        <p class="meta">来源：公司公告；第一财经；经济参考报　·　中际旭创另于 11 月 24 日披露 20 亿–40 亿元回购方案</p>
+        <div class="summary">
+          <p>三家公司的产品节奏比较一致：2026–2027 年主力仍是 800G/1.6T 可插拔。中际旭创称 1.6T 硅光已规模放量，并预计 NPO、XPO 需求将于 2027 年下半年逐步释放。新易盛称成都与泰国工厂都在扩产。天孚通信的 FAU、ELS 等 CPO/NPO 配套已有稳定量产，并在泰国新增约 16 万平方米用地。回购属于资本市场安排，不改变上述产品判断。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://static.cninfo.com.cn/finalpage/2026-11-24/1225685032.PDF">中际旭创回购公告（11 月 24 日）</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>源杰科技签下 17.44 亿元大功率激光器芯片订单</h2>
+        <p class="meta">来源：源杰科技公告　·　时间：2026 年 11 月 14 日（北京时间，UTC+8）</p>
+        <div class="summary">
+          <p>公司宣布收到“B 客户”大功率激光器芯片订单，不含税金额 17.44 亿元，客户名称未披露。公告已提示订单变更、中止及产能爬坡风险。大功率 CW 激光器是外置光源和硅光方案的关键物料，这条订单说明上游备货仍在发生，但不能据此认为行业总供给已经充足。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF">源杰科技公告</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>Coherent：数据中心与通信收入同比增 79%，称 800G / 1.6T 需求仍强</h2>
+        <p class="meta">来源：Coherent 官方财报；电话会记录　·　时间：2026 年 11 月 4 日</p>
+        <div class="summary">
+          <p>截至 9 月 30 日的 2027 财年第一季度，营收 23.70 亿美元，同比增 49.9%；其中数据中心与通信收入 19.52 亿美元，同比增 79%。管理层称 800G/1.6T 需求仍强，并披露与一家主要 AI 客户签署约 200 亿美元、为期五年的长期协议，收入预计 2028 年年初开始爬坡。磷化铟产能一季度已同比翻倍，计划到 2027 年年底再翻倍以上。<span class="note">长期协议和产能计划是公司单方披露，履约仍待后续验证。</span></p>
+        </div>
+        <ul class="links">
+          <li><a href="https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results">Coherent 财报</a></li>
+          <li><a href="https://www.fool.com/earnings/call-transcripts/2026/11/05/coherent-cohr-q1-2027-earnings-call-transcript/">电话会记录</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>华工正源、Cisco、Arista、Intel：本窗口增量有限</h2>
+        <p class="meta">来源：华工正源官网；NVIDIA 财报；Dell’Oro；Omdia　·　OCP 峰会为 10 月 12–15 日，仅作背景</p>
+        <div class="summary">
+          <p>华工正源在 10 月 OCP 展出 3.2T 可插拔、6.4T NPO 和 12.8T XPO，属于展会方案，不等于已经规模供货。Cisco 与英伟达的 USFP 仍被最新季报列为合作事项，但尚未对更广泛产业完全开放。Intel、铭普光磁在本窗口内未见可核对的重大数通新公告。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.genuine-opto.com/gsxw/500.jhtml">华工正源 OCP 报道</a></li>
+          <li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/">NVIDIA 财报</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" id="policy">
+      <div class="section-label">美国政策</div>
+
+      <article>
+        <h2>BIS 规则 11 月 19 日生效：管的是先进算力远程使用，不直接管制光模块</h2>
+        <p class="meta">来源：美国联邦公报；BIS 新闻稿　·　规则于 11 月 19 日生效，公众评论截止 2027 年 1 月 19 日</p>
+        <div class="summary">
+          <p>临时最终规则 <em>Addressing Remote Access to Advanced Semiconductors</em> 旨在防止通过第三国数据中心远程调用美国先进算力。规则还对印度尼西亚、马来西亚、新加坡、泰国、巴西增加先进半导体许可要求。它不直接管制光模块，但上述国家正是中国光模块厂商海外工厂和亚洲转口的重要节点，后续许可实践可能影响物流和客户审核节奏。这是已经生效的规则，实施细则和首批许可实践仍待观察。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">联邦公报规则全文</a></li>
+          <li><a href="https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology">BIS 新闻稿</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>路透：美方仍在推进限制进口中国产新型光模块，目前尚无正式规则</h2>
+        <p class="meta">来源：路透社独家（经 Investing.com 转载）；SDxCentral　·　时间：11 月 10 日、11 月 17 日</p>
+        <div class="summary">
+          <p>路透称，特朗普政府希望由 FCC 限制美国进口中国产新型光模块；微软、亚马逊、谷歌、Meta、Cisco 等已游说反对。消息人士称，政府在考虑以 3.2T 为门槛，该类产品预计 2028 年才开始放量。11 月 17 日报道称该措施仍在推进，但也指出若政府内部态度变化，方案仍可能被搁置。<span class="note">必须强调：这不是已经公布或生效的禁令。没有公开的规则文本，3.2T 门槛也尚未被 FCC 确认。</span></p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.investing.com/news/stock-market-news/exclusivemicrosoft-presses-trump-to-scuttle-expected-ban-on-chinese-data-center-technology-5014745">路透 11 月 10 日报道</a></li>
+          <li><a href="https://www.investing.com/news/stock-market-news/exclusivetrumps-china-data-center-curb-advances-despite-amazon-google-meta-lobbying-5032280">路透 11 月 17 日报道</a></li>
+          <li><a href="https://www.sdxcentral.com/news/microsoft-fighting-trump-administrations-proposed-ban-on-chinese-optical-transceivers-report/">SDxCentral</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>背景：中际旭创已被列入国防部 1260H 清单</h2>
+        <p class="meta">来源：美国联邦公报　·　时间：2026 年 6 月 10 日（较早发布，今天仍有效，非本周新列入）</p>
+        <div class="summary">
+          <p>该指定属于《国防授权法》第 1260H 条，与商务部 BIS 实体清单不是同一制度，不自动等同于全面贸易禁令，但会提高部分敏感网络的合规门槛。这是已存在数月的合规背景，应与仍在讨论中的 FCC 进口限制分开评估，不宜理解成已经禁止向美国云厂商供货。</p>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.federalregister.gov/documents/2026/06/10/2026-11571/notice-of-availability-of-designation-of-chinese-military-companies">联邦公报 1260H 通知</a></li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>本时段未见针对光模块或光芯片的新关税落地</h2>
+        <p class="meta">时间：2026 年 11 月 14–28 日</p>
+        <div class="summary">
+          <p>近两周白宫、BIS、美国贸易代表办公室及主流媒体公开信息中，没有检索到专门针对光模块、光芯片或光通信器件的新关税措施落地。对供应链影响更直接的，仍是已生效的 BIS 规则，以及仍在讨论中的 FCC 进口限制。</p>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>数通资讯 · 行业梳理 · 2026年11月28日</p>
+      <p>只收录已核对到来源的信息。结论保持审慎，不构成投资建议。</p>
+      <p>FCC 进口限制、LightCounting 长期预测转述、厂商能效数据及部分长期协议，文中已标明核实程度。</p>
+    </footer>
+  </div>
+</body>
+</html>
